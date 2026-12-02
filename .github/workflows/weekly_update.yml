@@ -50,7 +50,7 @@ jobs:
 
       # Save downloaded data even if a later step fails
       - name: Commit updated data
-        if: always() && steps.checkout.outcome == 'success'
+        if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
