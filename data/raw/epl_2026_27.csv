@@ -120,15 +120,15 @@ MatchID,Season,Date,Kickoff,Matchday,HomeTeam,AwayTeam,FTHG,FTAG,FTR,Status,Home
 560659,2026-27,2026-11-29,2026-11-29T14:05:00Z,12,Brighton,Newcastle,0.0,1.0,A,FINISHED,https://crests.football-data.org/397.png,https://crests.football-data.org/67.png
 560654,2026-27,2026-11-29,2026-11-29T16:30:00Z,12,Arsenal,Man City,2.0,2.0,D,FINISHED,https://crests.football-data.org/57.png,https://crests.football-data.org/65.png
 560668,2026-27,2026-12-01,2026-12-01T20:00:00Z,13,Coventry,Ipswich,2.0,0.0,H,FINISHED,https://crests.football-data.org/1076.png,https://crests.football-data.org/349.png
-560663,2026-27,2026-12-02,2026-12-02T19:30:00Z,13,Liverpool,Sunderland,,,,TIMED,https://crests.football-data.org/64.png,https://crests.football-data.org/71.png
-560664,2026-27,2026-12-02,2026-12-02T19:30:00Z,13,Hull,Nott'm Forest,,,,TIMED,https://crests.football-data.org/322.png,https://crests.football-data.org/351.png
-560665,2026-27,2026-12-02,2026-12-02T19:30:00Z,13,Chelsea,Crystal Palace,,,,TIMED,https://crests.football-data.org/61.png,https://crests.football-data.org/354.png
-560669,2026-27,2026-12-02,2026-12-02T19:30:00Z,13,Man City,Leeds,,,,TIMED,https://crests.football-data.org/65.png,https://crests.football-data.org/341.png
-560671,2026-27,2026-12-02,2026-12-02T20:15:00Z,13,Bournemouth,Brighton,,,,TIMED,https://crests.football-data.org/bournemouth.png,https://crests.football-data.org/397.png
-560670,2026-27,2026-12-02,2026-12-02T20:15:00Z,13,Newcastle,Man United,,,,TIMED,https://crests.football-data.org/67.png,https://crests.football-data.org/66.png
-560666,2026-27,2026-12-02,2026-12-02T20:15:00Z,13,Aston Villa,Everton,,,,TIMED,https://crests.football-data.org/58.png,https://crests.football-data.org/62.png
-560667,2026-27,2026-12-02,2026-12-02T20:15:00Z,13,Brentford,Arsenal,,,,TIMED,https://crests.football-data.org/402.png,https://crests.football-data.org/57.png
-560662,2026-27,2026-12-03,2026-12-03T20:00:00Z,13,Tottenham,Fulham,,,,TIMED,https://crests.football-data.org/73.png,https://crests.football-data.org/63.png
+560663,2026-27,2026-12-02,2026-12-02T19:30:00Z,13,Liverpool,Sunderland,2.0,1.0,H,FINISHED,https://crests.football-data.org/64.png,https://crests.football-data.org/71.png
+560664,2026-27,2026-12-02,2026-12-02T19:30:00Z,13,Hull,Nott'm Forest,1.0,1.0,D,FINISHED,https://crests.football-data.org/322.png,https://crests.football-data.org/351.png
+560665,2026-27,2026-12-02,2026-12-02T19:30:00Z,13,Chelsea,Crystal Palace,2.0,1.0,H,FINISHED,https://crests.football-data.org/61.png,https://crests.football-data.org/354.png
+560669,2026-27,2026-12-02,2026-12-02T19:30:00Z,13,Man City,Leeds,2.0,0.0,H,FINISHED,https://crests.football-data.org/65.png,https://crests.football-data.org/341.png
+560671,2026-27,2026-12-02,2026-12-02T20:15:00Z,13,Bournemouth,Brighton,0.0,0.0,D,FINISHED,https://crests.football-data.org/bournemouth.png,https://crests.football-data.org/397.png
+560670,2026-27,2026-12-02,2026-12-02T20:15:00Z,13,Newcastle,Man United,2.0,1.0,H,FINISHED,https://crests.football-data.org/67.png,https://crests.football-data.org/66.png
+560666,2026-27,2026-12-02,2026-12-02T20:15:00Z,13,Aston Villa,Everton,2.0,1.0,H,FINISHED,https://crests.football-data.org/58.png,https://crests.football-data.org/62.png
+560667,2026-27,2026-12-02,2026-12-02T20:15:00Z,13,Brentford,Arsenal,1.0,1.0,D,FINISHED,https://crests.football-data.org/402.png,https://crests.football-data.org/57.png
+560662,2026-27,2026-12-03,2026-12-03T20:00:00Z,13,Tottenham,Fulham,1.0,1.0,D,FINISHED,https://crests.football-data.org/73.png,https://crests.football-data.org/63.png
 560676,2026-27,2026-12-05,2026-12-05T12:30:00Z,14,Chelsea,Liverpool,,,,TIMED,https://crests.football-data.org/61.png,https://crests.football-data.org/64.png
 560673,2026-27,2026-12-05,2026-12-05T15:00:00Z,14,Man United,Coventry,,,,TIMED,https://crests.football-data.org/66.png,https://crests.football-data.org/1076.png
 560674,2026-27,2026-12-05,2026-12-05T15:00:00Z,14,Leeds,Ipswich,,,,TIMED,https://crests.football-data.org/341.png,https://crests.football-data.org/349.png
